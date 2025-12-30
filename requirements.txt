@@ -1,0 +1,5 @@
+# Defensive and Analysis Tools
+scapy
+requests
+yara-python
+cryptography

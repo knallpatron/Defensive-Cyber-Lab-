@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+pip-log.txt
+.tox/
+.coverage
+.mypy_cache/
+.pytest_cache/
+
+# Docker
+# Ignore the Docker build context cache
+.dockerignore
+
+# Ignore the virtual environment directory created inside the container
+venv/
+
+# Ignore any temporary files created by the setup script
+*.log
+*.tmp
